@@ -1,0 +1,104 @@
+body
+{font-family:'Segoe UI',sans-serif}
+
+        root {
+            --green: #0E7A4D;
+            --blue: #1D4ED8;
+            --light-green: #E8F5EE;
+            --light-blue: #EBF2FF
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #E8F5EE 0%, #EBF2FF 100%)
+        }
+
+        .btn-green {
+            background: var(--green) !important;
+            color: #fff !important;
+            border: none !important
+        }
+
+        .btn-green:hover {
+            background: #0A5E3B !important;
+            color: #fff !important
+        }
+
+        .btn-blue {
+            background: var(--blue) !important;
+            color: #fff !important;
+            border: none !important
+        }
+
+        .btn-blue:hover {
+            background: #1E40AF !important;
+            color: #fff !important
+        }
+
+        .text-green {
+            color: var(--green) !important
+        }
+
+        .text-blue {
+            color: var(--blue) !important
+        }
+
+        .bg-light-green {
+            background: var(--light-green)
+        }
+
+        .bg-light-blue {
+            background: var(--light-blue)
+        }
+
+        .badge-verified {
+            background: #D1FAE5;
+            color: #065F46;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700
+        }
+
+        .badge-blue {
+            background: #DBEAFE;
+            color: #1E40AF;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700
+        }
+
+        .cat-card {
+            background: #fff;
+            border: 2px solid #E8F5EE;
+            border-radius: 16px;
+            padding: 22px;
+            text-align: center;
+            transition: 0.3s
+        }
+
+        .cat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(14, 122, 77, .15);
+            border-color: #0E7A4D
+        }
+
+        .card {
+            border-radius: 16px;
+            overflow: hidden;
+            border: none
+        }
+
+        .top-bar {
+            background: var(--green);
+            color: #fff
+        }
+
+        .navbar-brand {
+            color: var(--green) !important
+        }
+    
